@@ -1,0 +1,138 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f5f5f5, #ffe5e5);
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: linear-gradient(90deg, #e63946, #f77f00);
+  color: white;
+  padding: 25px 20px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: bold;
+  padding: 5px 8px;
+  border-radius: 4px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+nav a:hover {
+  background-color: rgba(255,255,255,0.2);
+  transform: scale(1.05);
+}
+
+nav a.active {
+  border-bottom: 3px solid #ffd166;
+}
+
+main.content {
+  max-width: 650px;
+  margin: 60px auto;
+  background: white;
+  padding: 45px 35px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+h2 {
+  color: #e63946;
+  margin-bottom: 25px;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+p {
+  color: #555;
+  font-size: 1.15rem;
+  margin-bottom: 30px;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  background: #ffe5e5;
+  margin: 12px 0;
+  padding: 15px 18px;
+  border-left: 6px solid #f77f00;
+  border-radius: 8px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+li:hover {
+  transform: translateX(5px);
+  box-shadow: 2px 4px 10px rgba(0,0,0,0.1);
+}
+
+li strong {
+  color: #e63946;
+}
+
+.btn {
+  display: inline-block;
+  background: linear-gradient(135deg, #e63946, #f77f00);
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 14px 28px;
+  border-radius: 8px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, #f77f00, #ffd166);
+  transform: scale(1.05);
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #555;
+  margin-top: 50px;
+  background-color: #ffe5e5;
+  border-top: 2px solid #f77f00;
+}
+
+/* ===========================
+   ERROR PAGE STYLING
+=========================== */
+
+/* Apply special background and left border for 404 & 500 pages */
+body.error-page main.content {
+  background: #fff0f0;
+  border-left: 6px solid #e63946;
+}
+
+/* Make error titles bigger and match accent color */
+body.error-page main.content h1 {
+  font-size: 2.2rem;
+  color: #e63946;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+/* Smaller, scrollable stack trace for 500 page */
+body.error-page main.content pre {
+  text-align: left;
+  font-size: 0.9rem;
+  background: #f9f9f9;
+  padding: 12px;
+  border-radius: 6px;
+  overflow-x: auto;
+  max-height: 300px;
+}
+
+/* Optional: slightly adjust paragraph spacing on error pages */
+body.error-page main.content p {
+  margin-bottom: 20px;
+}

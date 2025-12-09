@@ -1,0 +1,13 @@
+<%- include("partials/header") %>
+
+<main class="content">
+  <h2><%= pageTitle %></h2>
+  <p><strong>Date:</strong> <%= delivery.date %></p>
+  <p><strong>Deliveries:</strong> <%= delivery.deliveries %></p>
+  <p><strong>Tips:</strong> $<%= delivery.tips %></p>
+  <p class="meta">Total deliveries this session: <%= sessionDeliveries %></p>
+  <a href="/add" class="btn">Add Another</a>
+  <a href="/history" class="btn">View History</a>
+</main>
+
+<%- include("partials/footer") %>

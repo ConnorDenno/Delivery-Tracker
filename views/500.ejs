@@ -1,0 +1,15 @@
+<%- include('partials/header') %>
+<body class="error-page">
+<main class="content">
+  <h1>Uh-oh! Something went wrong</h1>
+  <p><%= message %></p>
+  <% if (stack) { %>
+    <details>
+      <summary>Technical details</summary>
+      <pre><%= stack %></pre>
+    </details>
+  <% } %>
+  <a class="btn" href="/">Return Home</a>
+</main>
+<%- include('partials/footer') %>
+</body>

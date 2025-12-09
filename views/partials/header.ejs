@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title><%= pageTitle %></title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="icon" href="/favicon.ico" />
+  </head>
+  <body>
+    <header>
+      <h1><%= siteTitle %> 🍕</h1>
+      <nav>
+        <a href="/" class="<%= activePage === 'home' ? 'active' : '' %>">Home</a>
+        <a href="/history" class="<%= activePage === 'history' ? 'active' : '' %>">Delivery History</a>
+        <a href="/add" class="<%= activePage === 'add' ? 'active' : '' %>">Add Delivery</a>
+        <a href="/stats" class="<%= activePage === 'stats' ? 'active' : '' %>">Stats</a>
+        <a href="/about" class="<%= activePage === 'about' ? 'active' : '' %>">About</a>
+      </nav>
+
+      <p class="meta">Deliveries logged this session: <%= sessionDeliveries %></p>
+      
+      <hr>
+    </header>

@@ -1,0 +1,16 @@
+<%- include("partials/header") %>
+
+<main class="content">
+  <h2><%= pageTitle %></h2>
+  <p>Total deliveries logged: <%= history.length %></p>
+  <p>Average tip per delivery: $<%= averageTip %></p>
+  <ul>
+    <% history.forEach(day => { %>
+      <li>
+        <strong><%= day.date %>:</strong> <%= day.deliveries %> deliveries, $<%= day.tips %> tips
+      </li>
+    <% }) %>
+  </ul>
+</main>
+
+<%- include("partials/footer") %>
